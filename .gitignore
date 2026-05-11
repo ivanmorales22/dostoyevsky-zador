@@ -204,6 +204,9 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# Heavy files
+red-files.tar.bz2
+
 # Ruff stuff:
 .ruff_cache/
 
